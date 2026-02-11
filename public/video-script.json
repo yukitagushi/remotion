@@ -1,0 +1,220 @@
+{
+  "title": "DX人材育成サービス紹介動画",
+  "format": "standard",
+  "bgm": "corporate-bright",
+  "bgmVolume": 0.12,
+  "navigator": {
+    "character": "dx-navigator",
+    "position": "bottom-left",
+    "style": "3d-anime"
+  },
+  "watermark": "logo",
+  "scenes": [
+    {
+      "mode": "title-motion",
+      "text": "DX時代に必要な人材を、社内から育てる。",
+      "audio": "parts/001_dx-navigator.mp3",
+      "titleText": "DX人材育成プログラム",
+      "subtitle": "現場で即戦力になるDXスキルを3ヶ月で習得",
+      "logo": "images/dx-academy-logo.png",
+      "animation": "fade-scale-in",
+      "background": "gradient-blue-green"
+    },
+    {
+      "mode": "default",
+      "text": "現場で即戦力になるDXスキルを3ヶ月で習得できる、実践型プログラムをご紹介します。",
+      "audio": "parts/002_dx-navigator.mp3",
+      "background": "gradient-blue-green"
+    },
+    {
+      "mode": "default",
+      "text": "いま多くの企業が、DX推進の壁に直面しています。",
+      "audio": "parts/003_dx-navigator.mp3",
+      "section": "課題",
+      "image": "images/dx-challenge.png",
+      "background": "white-clean",
+      "transition": "fade"
+    },
+    {
+      "mode": "comic-dialogue",
+      "text": "現場ではこんな声が聞こえてきます。",
+      "audio": "parts/004_dx-navigator.mp3",
+      "phase": "before",
+      "section": "課題提起",
+      "dialogues": [
+        {
+          "speaker": "部長",
+          "avatar": "images/avatar-manager.png",
+          "bubble": "DXを進めろと言われても、誰に任せればいいのか…",
+          "position": "left",
+          "emotion": "worried"
+        },
+        {
+          "speaker": "担当者",
+          "avatar": "images/avatar-staff.png",
+          "bubble": "外部コンサルは高いし、社内にノウハウが残らないんですよね",
+          "position": "right",
+          "emotion": "thinking"
+        },
+        {
+          "speaker": "部長",
+          "avatar": "images/avatar-manager.png",
+          "bubble": "研修も試したけど、座学ばかりで現場で使えるレベルにならなくて…",
+          "position": "left",
+          "emotion": "worried"
+        }
+      ],
+      "background": "light-gray",
+      "transition": "slideLeft"
+    },
+    {
+      "mode": "default",
+      "text": "そこでご提案したいのが、DX人材育成プログラムです。",
+      "audio": "parts/005_dx-navigator.mp3",
+      "background": "white-clean",
+      "transition": "fade"
+    },
+    {
+      "mode": "chapter-list",
+      "text": "本プログラムは、実践型の5つのカリキュラムで構成されています。",
+      "audio": "parts/006_dx-navigator.mp3",
+      "section": "カリキュラム",
+      "chapters": [
+        { "number": 1, "title": "DXリテラシー基礎", "icon": "lightbulb", "color": "#3B82F6" },
+        { "number": 2, "title": "データ分析入門", "icon": "chart", "color": "#10B981" },
+        { "number": 3, "title": "AI・自動化ツール活用", "icon": "robot", "color": "#8B5CF6" },
+        { "number": 4, "title": "業務プロセス設計", "icon": "gear", "color": "#F59E0B" },
+        { "number": 5, "title": "DXプロジェクト実践", "icon": "rocket", "color": "#EF4444" }
+      ],
+      "animation": "stagger-slide-in",
+      "background": "white-clean"
+    },
+    {
+      "mode": "default",
+      "text": "DXリテラシーの基礎から始まり、データ分析、AI活用、業務プロセス設計へと段階的に学びます。",
+      "audio": "parts/007_dx-navigator.mp3",
+      "background": "white-clean"
+    },
+    {
+      "mode": "default",
+      "text": "最終章ではDXプロジェクトの実践演習に取り組み、即戦力として現場に戻れます。",
+      "audio": "parts/008_dx-navigator.mp3",
+      "background": "white-clean",
+      "highlight": {
+        "text": "即戦力として現場に戻れる",
+        "sound": "pa"
+      }
+    },
+    {
+      "mode": "default",
+      "text": "各講座にはハンズオン演習が含まれ、座学だけで終わりません。",
+      "audio": "parts/009_dx-navigator.mp3",
+      "background": "white-clean"
+    },
+    {
+      "mode": "logo-burst",
+      "text": "業界をリードする企業のツールとフレームワークを実践的に学びます。",
+      "audio": "parts/010_dx-navigator.mp3",
+      "section": "導入ツール",
+      "logos": [
+        { "name": "ChatGPT", "image": "images/logo-chatgpt.png" },
+        { "name": "Notion", "image": "images/logo-notion.png" },
+        { "name": "Canva", "image": "images/logo-canva.png" },
+        { "name": "Gamma", "image": "images/logo-gamma.png" },
+        { "name": "NapkinAI", "image": "images/logo-napkinai.png" },
+        { "name": "NoLang", "image": "images/logo-nolang.png" }
+      ],
+      "burstStyle": "pop-scatter",
+      "background": "white-clean",
+      "transition": "fade"
+    },
+    {
+      "mode": "default",
+      "text": "PythonやTableau、Power BIといったデータ分析ツールに加え、ChatGPTやZapierなど最新のAI・自動化ツールも扱います。",
+      "audio": "parts/011_dx-navigator.mp3",
+      "background": "white-clean"
+    },
+    {
+      "mode": "default",
+      "text": "では、実際に導入した企業ではどんな変化が起きたのでしょうか。",
+      "audio": "parts/012_dx-navigator.mp3",
+      "background": "white-clean",
+      "transition": "fade"
+    },
+    {
+      "mode": "comic-dialogue",
+      "text": "",
+      "audio": "parts/012_dx-navigator.mp3",
+      "phase": "after",
+      "section": "導入効果",
+      "dialogues": [
+        {
+          "speaker": "部長",
+          "avatar": "images/avatar-manager.png",
+          "bubble": "受講者が自分でダッシュボードを作れるようになったよ！",
+          "position": "left",
+          "emotion": "excited"
+        },
+        {
+          "speaker": "担当者",
+          "avatar": "images/avatar-staff.png",
+          "bubble": "RPAで月40時間の業務を自動化できました！",
+          "position": "right",
+          "emotion": "impressed"
+        },
+        {
+          "speaker": "部長",
+          "avatar": "images/avatar-manager.png",
+          "bubble": "社内にDX推進チームが自然と立ち上がったんだ",
+          "position": "left",
+          "emotion": "excited"
+        }
+      ],
+      "highlight": {
+        "text": "月40時間の業務削減を実現",
+        "sound": "shakin"
+      },
+      "background": "gradient-green-light",
+      "transition": "slideRight"
+    },
+    {
+      "mode": "mockup-display",
+      "text": "受講者専用のオンライン学習プラットフォームで、いつでもどこでも学べます。",
+      "audio": "parts/013_dx-navigator.mp3",
+      "section": "学習環境",
+      "mockupImage": "images/lms-screenshot.png",
+      "device": "laptop",
+      "annotations": [
+        { "point": [0.2, 0.3], "label": "進捗ダッシュボード" },
+        { "point": [0.7, 0.4], "label": "ハンズオン演習" },
+        { "point": [0.5, 0.8], "label": "メンター質問機能" }
+      ],
+      "animation": "float-in",
+      "background": "white-clean",
+      "transition": "fade"
+    },
+    {
+      "mode": "default",
+      "text": "進捗ダッシュボードで学習状況を一目で把握でき、メンターへの質問機能で疑問もすぐに解消できます。",
+      "audio": "parts/014_dx-navigator.mp3",
+      "background": "white-clean"
+    },
+    {
+      "mode": "default",
+      "text": "受講期間は3ヶ月。業務と両立しながら、着実にDXスキルを身につけられます。",
+      "audio": "parts/015_dx-navigator.mp3",
+      "background": "white-clean"
+    },
+    {
+      "mode": "cta",
+      "text": "DX人材育成を、今日から始めませんか。まずは無料トライアルでお試しください。",
+      "audio": "parts/016_dx-navigator.mp3",
+      "ctaText": "無料トライアルに申し込む",
+      "ctaUrl": "https://example.com/dx-academy/trial",
+      "contactInfo": "お問い合わせ: info@example.com / 03-1234-5678",
+      "animation": "pulse",
+      "background": "gradient-blue-green",
+      "transition": "fade"
+    }
+  ]
+}

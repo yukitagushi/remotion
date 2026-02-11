@@ -1,0 +1,18 @@
+{
+  "narrator": {
+    "voice_id": "RBnMinrYKeccY3vaUxlZ",
+    "name": "ナビゲーター（メイン）"
+  },
+  "dx-navigator": {
+    "voice_id": "RBnMinrYKeccY3vaUxlZ",
+    "name": "DXナビゲーター"
+  },
+  "新人": {
+    "voice_id": "TxGEqnHWrfWFTfGW9XjX",
+    "name": "新人（Josh - 若い男性）"
+  },
+  "先輩": {
+    "voice_id": "onwK4e9ZLuTAKqWW03F9",
+    "name": "先輩（Daniel - 深く落ち着いた男性）"
+  }
+}
