@@ -16,6 +16,8 @@ export const GRADIENTS: Record<string, string> = {
   "corporate-blue": "linear-gradient(180deg, #1E3A8A, #2563EB, #3B82F6)",
   "white-clean": "linear-gradient(180deg, #FFFFFF, #F0F4F8)",
   "light-gray": "linear-gradient(180deg, #F1F5F9, #E2E8F0)",
+  "electric-studio": "linear-gradient(135deg, #0a0a0a, #111111)",
+  "electric-studio-accent": "linear-gradient(135deg, #0a0a0a 0%, #0d1030 50%, #0a0a0a 100%)",
 };
 
 export function resolveBackground(bgName: string | undefined): string | null {

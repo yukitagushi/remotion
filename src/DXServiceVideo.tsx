@@ -6,12 +6,22 @@ import { WATERMARK } from "./constants";
 
 // Scene components
 import { DefaultScene } from "./components/scenes/DefaultScene";
+import { DefaultSceneV2 } from "./components/scenes/DefaultSceneV2";
 import { TitleMotionScene } from "./components/scenes/TitleMotionScene";
+import { TitleMotionSceneV2 } from "./components/scenes/TitleMotionSceneV2";
 import { ChapterListScene } from "./components/scenes/ChapterListScene";
+import { ChapterListSceneV2 } from "./components/scenes/ChapterListSceneV2";
 import { LogoBurstScene } from "./components/scenes/LogoBurstScene";
+import { LogoBurstSceneV2 } from "./components/scenes/LogoBurstSceneV2";
 import { ComicDialogueScene } from "./components/scenes/ComicDialogueScene";
+import { ComicDialogueSceneV2 } from "./components/scenes/ComicDialogueSceneV2";
 import { MockupDisplayScene } from "./components/scenes/MockupDisplayScene";
 import { CTAScene } from "./components/scenes/CTAScene";
+import { CTASceneV2 } from "./components/scenes/CTASceneV2";
+import { StatsGridSceneV2 } from "./components/scenes/StatsGridSceneV2";
+import { FeatureCardsSceneV2 } from "./components/scenes/FeatureCardsSceneV2";
+import { PricingSceneV2 } from "./components/scenes/PricingSceneV2";
+import { MonitorFrameV2 } from "./components/MonitorFrameV2";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 type SceneData = Record<string, any>;
@@ -27,6 +37,20 @@ const SCENE_COMPONENTS: Record<string, React.FC<{ scene: any }>> = {
   cta: CTAScene,
 };
 
+// Design-enhanced scene variants
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const V2_SCENE_COMPONENTS: Record<string, React.FC<{ scene: any }>> = {
+  default: DefaultSceneV2,
+  "title-motion": TitleMotionSceneV2,
+  "chapter-list": ChapterListSceneV2,
+  "logo-burst": LogoBurstSceneV2,
+  "comic-dialogue": ComicDialogueSceneV2,
+  "stats-grid": StatsGridSceneV2,
+  "feature-cards": FeatureCardsSceneV2,
+  pricing: PricingSceneV2,
+  cta: CTASceneV2,
+};
+
 type NavigatorConfig = {
   character: string;
   position?: "bottom-left" | "bottom-right";
@@ -39,6 +63,7 @@ type Props = {
   bgm?: string;
   bgmVolume?: number;
   watermark?: string | false;
+  designPreset?: string;
 };
 
 export const DXServiceVideo: React.FC<Props> = ({
@@ -47,6 +72,7 @@ export const DXServiceVideo: React.FC<Props> = ({
   bgm = "corporate-bright",
   bgmVolume = 0.12,
   watermark = "logo",
+  designPreset,
 }) => {
   const { fps } = useVideoConfig();
 
@@ -88,7 +114,17 @@ export const DXServiceVideo: React.FC<Props> = ({
       {/* Scenes */}
       {sceneTimeline.map((entry, i) => {
         const mode = entry.scene.mode ?? "default";
-        const SceneComponent = SCENE_COMPONENTS[mode] ?? DefaultScene;
+        const preset = designPreset ?? entry.scene.designPreset;
+        const isV2 = !!(preset && V2_SCENE_COMPONENTS[mode]);
+        const SceneComponent =
+          (isV2 ? V2_SCENE_COMPONENTS[mode] : null) ??
+          SCENE_COMPONENTS[mode] ??
+          DefaultScene;
+
+        // V2 scenes: wrap in monitor frame, suppress subtitle inside scene
+        const sceneProps = isV2
+          ? { ...entry.scene, text: "" }
+          : entry.scene;
 
         return (
           <Sequence
@@ -97,7 +133,13 @@ export const DXServiceVideo: React.FC<Props> = ({
             durationInFrames={entry.duration}
           >
             <TransitionWrapper transition={entry.scene.transition}>
-              <SceneComponent scene={entry.scene} />
+              {isV2 ? (
+                <MonitorFrameV2>
+                  <SceneComponent scene={sceneProps} />
+                </MonitorFrameV2>
+              ) : (
+                <SceneComponent scene={entry.scene} />
+              )}
             </TransitionWrapper>
           </Sequence>
         );
